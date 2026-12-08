@@ -1,0 +1,12 @@
+== OS ==
+Description:	Ubuntu 26.04.1 LTS
+== Kernel ==
+7.0.0-44-generic
+== CPU ==
+CPU(s):                                  12
+Model name:                              12th Gen Intel(R) Core(TM) i5-12450H
+CPU(s) scaling MHz:                      29%
+== RAM ==
+Mem:            14Gi       7.7Gi       855Mi       1.2Gi       6.6Gi       6.8Gi
+== OpenSSL ==
+OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
