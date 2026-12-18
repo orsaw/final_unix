@@ -5,7 +5,7 @@ set -e
 
 H2LOAD="/opt/nghttp2-h3/bin/h2load"
 BASE_URL="https://bench.local"
-OUT_DIR="results"
+OUT_DIR="${OUT_DIR:-results}"
 RAW_DIR="$OUT_DIR/raw"
 CSV="$OUT_DIR/results.csv"
 VER="$OUT_DIR/versions.txt"
@@ -31,7 +31,7 @@ done
     echo "W1: -c 1 -m 1 -n 5 /big.bin (10 MB)"
     echo "W2: h1 -c 6 -m 1, h2/h3 -c 1 -m 100; -n 100 over /small/0..99.bin (10 KB each)"
     echo "W3: -c 20 -m 1 -n 200 /small/0.bin"
-    echo "S1 none, S2 netem delay 50ms, S3 netem loss 1%, S4 netem loss 5% (on lo)"
+    echo "S1 none, S2 netem delay 50ms, S3 netem loss 1%, S4 netem loss 5%, S5 netem delay 50ms loss 1% (on lo)"
 } > "$VER"
 
 echo "protocol,scenario,workload,run,connect_ms,ttfb_ms,total_ms,req_per_s,failed" > "$CSV"
@@ -43,6 +43,7 @@ set_netem() {
         S2) tc qdisc add dev lo root netem delay 50ms ;;
         S3) tc qdisc add dev lo root netem loss 1% ;;
         S4) tc qdisc add dev lo root netem loss 5% ;;
+        S5) tc qdisc add dev lo root netem delay 50ms loss 1% ;;
     esac
 }
 
