@@ -1,0 +1,29 @@
+starting benchmark...
+spawning thread #0: 20 total client(s). 200 total requests
+TLS Protocol: TLSv1.3
+Cipher: TLS_AES_128_GCM_SHA256
+Server Temp Key: X25519 253 bits
+Certificate: ECDSA prime256v1 256 bits
+Negotiated Group: x25519
+Resumption: no
+Application protocol: h2
+progress: 10% done
+progress: 20% done
+progress: 30% done
+progress: 40% done
+progress: 50% done
+progress: 60% done
+progress: 70% done
+progress: 80% done
+progress: 90% done
+progress: 100% done
+
+finished in 1.01s, 197.22 req/s, 1.97MB/s
+requests: 200 total, 200 started, 200 done, 200 succeeded, 0 failed, 0 errored, 0 timeout
+status codes: 200 2xx, 0 3xx, 0 4xx, 0 5xx
+traffic: 1.99MB (2090980) total, 35.74KB (36600) headers (space savings 32.47%), 1.95MB (2048000) data
+                 min         max         median     p95        p99        mean         sd        +/- sd
+request     :       82us    202.56ms       747us     1.23ms     1.58ms     1.66ms     14.28ms    99.50%
+connect     :     4.36ms       1.01s      9.88ms      1.01s      1.01s    69.38ms    225.83ms    95.00%
+TTFB        :    13.70ms       1.01s     14.80ms      1.01s      1.01s    74.40ms    224.63ms    95.00%
+req/s       :       9.87      578.06      417.75     578.06     578.06     402.55      172.49    80.00%

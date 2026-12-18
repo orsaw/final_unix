@@ -1,0 +1,11 @@
+date=2026-12-18T21:45:56Z
+os=Ubuntu 26.04.1 LTS
+kernel=7.0.0-44-generic
+openssl=OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+nginx=nginx version: nginx/1.28.3 (Ubuntu)
+h2load=h2load nghttp2/1.69.0
+runs_per_test=5
+W1: -c 1 -m 1 -n 5 /big.bin (10 MB)
+W2: h1 -c 6 -m 1, h2/h3 -c 1 -m 100; -n 100 over /small/0..99.bin (10 KB each)
+W3: -c 20 -m 1 -n 200 /small/0.bin
+S1 none, S2 netem delay 50ms, S3 netem loss 1%, S4 netem loss 5% (on lo)

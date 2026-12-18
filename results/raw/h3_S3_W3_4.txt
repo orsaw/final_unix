@@ -1,0 +1,36 @@
+starting benchmark...
+spawning thread #0: 20 total client(s). 200 total requests
+TLS Protocol: TLSv1.3
+Cipher: TLS_AES_128_GCM_SHA256
+Server Temp Key: X25519 253 bits
+Certificate: ECDSA prime256v1 256 bits
+Negotiated Group: x25519
+Resumption: no
+Application protocol: h3
+progress: 10% done
+progress: 20% done
+progress: 30% done
+progress: 40% done
+progress: 50% done
+progress: 60% done
+progress: 70% done
+progress: 80% done
+progress: 90% done
+progress: 100% done
+
+finished in 1.08s, 185.10 req/s, 1.84MB/s
+requests: 200 total, 200 started, 200 done, 200 succeeded, 0 failed, 0 errored, 0 timeout
+status codes: 200 2xx, 0 3xx, 0 4xx, 0 5xx
+traffic: 1.99MB (2086580) total, 36.13KB (37000) headers (space savings 31.73%), 1.95MB (2048000) data
+UDP datagram: 519 sent, 1862 received
+                 min         max         median     p95        p99        mean         sd        +/- sd
+request     :      168us     61.52ms      1.42ms    10.61ms    57.81ms     3.71ms      8.84ms    96.00%
+connect     :     8.40ms       1.01s     14.66ms      1.01s      1.01s   113.18ms    305.17ms    90.00%
+TTFB        :    19.49ms       1.01s     21.44ms      1.01s      1.01s   119.81ms    303.44ms    90.00%
+req/s       :       9.27      308.71      257.31     308.71     308.71     214.81      100.65    80.00%
+min RTT     :       53us       502us       273us      502us      502us      253us       125us    65.00%
+smoothed RTT:      426us      3.37ms      2.76ms     3.37ms     3.37ms     2.60ms       793us    85.00%
+packets sent:         16          50          26         50         50      27.95       11.84    75.00%
+packets recv:         93          99          93         99         99      94.10        1.83    90.00%
+packets lost:          0           1           0          1          1       0.25        0.44    75.00%
+GRO packets :          1           1           1          1          1       1.00        0.00   100.00%
