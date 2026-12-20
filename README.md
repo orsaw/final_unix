@@ -8,7 +8,7 @@ we test all three with one client (h2load with http/3) under 5 network condition
 team
 - Uliana Dobrynina - server, tls, unix setup, http/3 client build, final runs, traffic captures
 - Ekaterina - test content, netem, benchmark script, medians
-- Aleksei - protocol analysis, wireshark, graphs, report, slides
+- Alexey Kuznetsov - protocol analysis, wireshark, graphs, report, slides
 
 ## whats in the repo
 
@@ -134,7 +134,7 @@ every test runs 5 times, we take the median
 ```bash
 sudo SCENARIOS="S1 S2 S3 S4 S5" bash bench/run_all.sh
 sudo chown -R $USER:$USER results
-python3 bench/medians.py
+python3 bench/medians.py > results/medians.md
 ```
 
 it takes about 30-40 min
